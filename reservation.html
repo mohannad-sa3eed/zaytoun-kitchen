@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserve your table online at Zaytoun Kitchen for lunch or dinner in Alexandria.">
+  <title>Zaytoun Kitchen | Reservation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Zaytoun Kitchen</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="reservation.html" class="active">Reservation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeBtn" class="icon-btn" type="button">Dark</button>
+        <button id="menuBtn" class="icon-btn menu-toggle" type="button">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main class="section container">
+    <div class="section-header">
+      <h1>Reserve a Table</h1>
+      <p>Fill out the form below and we will confirm your booking</p>
+    </div>
+    <div class="form-card">
+      <form id="reservationForm" novalidate>
+        <div class="form-group">
+          <label for="resName">Full Name</label>
+          <input type="text" id="resName" placeholder="Enter your full name">
+          <span class="error-msg" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="resEmail">Email Address</label>
+          <input type="email" id="resEmail" placeholder="name@example.com">
+          <span class="error-msg" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="resPhone">Phone Number</label>
+          <input type="tel" id="resPhone" placeholder="01000000000">
+          <span class="error-msg" id="phoneError"></span>
+        </div>
+        <div class="form-group">
+          <label for="resDate">Date</label>
+          <input type="date" id="resDate">
+          <span class="error-msg" id="dateError"></span>
+        </div>
+        <div class="form-group">
+          <label for="resGuests">Number of Guests</label>
+          <select id="resGuests">
+            <option value="">Select guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6">6+ Guests</option>
+          </select>
+          <span class="error-msg" id="guestsError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+        <div id="successMsg" class="success-msg hidden"></div>
+      </form>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Zaytoun Kitchen</h3>
+        <p>Authentic Mediterranean cooking in a calm and welcoming space.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Opening Hours</h3>
+        <p>Daily: 12:00 PM - 11:00 PM</p>
+        <p>Phone: +20 100 000 0000</p>
+        <p>Location: Stanley, Alexandria</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Zaytoun Kitchen | 2026</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

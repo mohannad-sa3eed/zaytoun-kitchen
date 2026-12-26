@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Zaytoun Kitchen's full Mediterranean menu including starters, main dishes, fresh drinks, and desserts.">
+  <title>Zaytoun Kitchen | Menu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Zaytoun Kitchen</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="about.html">About</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeBtn" class="icon-btn" type="button">Dark</button>
+        <button id="menuBtn" class="icon-btn menu-toggle" type="button">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main class="section container">
+    <div class="section-header">
+      <h1>Our Menu</h1>
+      <p>Choose a category to filter our fresh dishes and drinks</p>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" type="button" data-filter="all">All</button>
+      <button class="filter-btn" type="button" data-filter="starters">Starters</button>
+      <button class="filter-btn" type="button" data-filter="mains">Mains</button>
+      <button class="filter-btn" type="button" data-filter="drinks">Drinks</button>
+      <button class="filter-btn" type="button" data-filter="desserts">Desserts</button>
+    </div>
+    <div class="cards-grid">
+      <article class="card menu-item" data-category="starters">
+        <img src="images/mezze.jpg" alt="Mediterranean mezze platter with hummus, falafel, olives, and pita bread">
+        <div class="card-body">
+          <h3>Artisanal Mezze Platter</h3>
+          <p>Creamy hummus, crispy falafel, marinated olives, fresh vegetables, and warm pita.</p>
+          <span class="price">180 EGP</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="mains">
+        <img src="images/kebab.jpg" alt="Spiced grilled lamb kebab skewers with saffron rice and yogurt sauce">
+        <div class="card-body">
+          <h3>Spiced Lamb Kebabs</h3>
+          <p>Tender grilled skewers served with saffron rice, roasted vegetables, and yogurt dip.</p>
+          <span class="price">290 EGP</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="mains">
+        <img src="images/hero.jpg" alt="Grilled sea bass with lemon, cherry tomatoes, olives, and herbs">
+        <div class="card-body">
+          <h3>Grilled Sea Bass</h3>
+          <p>Fresh coastal fish grilled with lemon, herbs, olive oil, and warm flatbread.</p>
+          <span class="price">340 EGP</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="drinks">
+        <img src="images/drink.jpg" alt="Fresh mint lemonade with ice cubes and lemon slices in a tall glass">
+        <div class="card-body">
+          <h3>Fresh Mint Lemonade</h3>
+          <p>Chilled lemon juice blended with fresh garden mint leaves and ice.</p>
+          <span class="price">65 EGP</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="desserts">
+        <img src="images/dessert.jpg" alt="Golden crispy pistachio baklava drizzled with light honey syrup">
+        <div class="card-body">
+          <h3>Pistachio Baklava</h3>
+          <p>Flaky golden pastry layers filled with crushed pistachios and light honey syrup.</p>
+          <span class="price">110 EGP</span>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Zaytoun Kitchen</h3>
+        <p>Authentic Mediterranean cooking in a calm and welcoming space.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Opening Hours</h3>
+        <p>Daily: 12:00 PM - 11:00 PM</p>
+        <p>Phone: +20 100 000 0000</p>
+        <p>Location: Stanley, Alexandria</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Zaytoun Kitchen | 2026</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
